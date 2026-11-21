@@ -1,0 +1,18 @@
+{
+	"name" : "Chat Input Fix",
+	"description" : "Keeps the chat box you are typing in visible (end screens, drop-in pause) and carries an unsent message over to the next screen's chat instead of losing or hiding it. Local only: nothing extra is sent.",
+	"author" : "jpmercier",
+	"version" : "1.0.0",
+	"blt_version" : 2,
+	"color" : "0.3 0.7 0.9",
+	"hooks" : [
+		{
+			"hook_id" : "lib/managers/chatmanager",
+			"script_path" : "lua/chatinputfix.lua"
+		},
+		{
+			"hook_id" : "lib/managers/hud/hudchat",
+			"script_path" : "lua/chatinputfix.lua"
+		}
+	]
+}
